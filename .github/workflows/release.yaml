@@ -223,6 +223,7 @@ jobs:
           releaseNotes: ${{ steps.changelog.outputs.changelog }}
           license: Unlicense
           licenseFile: LICENSE
+          timeout: 500
 
       - name: Upload signed XPI to GitHub Release
         env:
