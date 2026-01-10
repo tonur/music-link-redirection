@@ -12,4 +12,4 @@ In the case that the API stops working, this extension will too.
 The API is rate limited to 10 request per minute.
 
 ## Credits
-- Icon by [Chrasian](https://twitter.com/chrasian) on Twitter
+- Icon by [Chrasian](https://twitter.com/chrasian)
