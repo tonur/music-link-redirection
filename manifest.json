@@ -6,6 +6,7 @@
   "permissions": [
     "*://open.spotify.com/*",
     "*://music.youtube.com/match*",
+    "*://listen.tidal.com/*",
     "https://api.song.link/*",
     "webRequest",
     "webRequestBlocking",
